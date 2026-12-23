@@ -27,3 +27,8 @@ StartupWMClass=...
   here.](https://askubuntu.com/questions/367396/what-does-the-startupwmclass-field-of-a-desktop-file-represent)
 
 Afterwards, invoke `xdg-desktop-menu forceupdate`.
+
+## This directory
+
+These are only examples for my own XSG confs. There is no automated set-up for
+these. Most likely, you have to edit the `Exec` and `Icon` paths.
