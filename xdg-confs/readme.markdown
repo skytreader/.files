@@ -30,5 +30,5 @@ Afterwards, invoke `xdg-desktop-menu forceupdate`.
 
 ## This directory
 
-These are only examples for my own XSG confs. There is no automated set-up for
+These are only examples for my own XDG confs. There is no automated set-up for
 these. Most likely, you have to edit the `Exec` and `Icon` paths.
