@@ -2,7 +2,11 @@
 
 ## Krita-Wacom combo not compatible with the default Wayland version
 
-Downgrade Wayland.
+Downgrade (x)Wayland to version 24.1.9. Then hold:
+
+```
+sudo apt-mark hold xwayland
+```
 
 ## Window tiling is too aggressive
 
